@@ -4,8 +4,6 @@
   const titleEl = document.getElementById("flow-title");
   const subEl = document.getElementById("flow-sub");
   const countEl = document.getElementById("flow-count");
-  const prev = document.getElementById("flow-prev");
-  const next = document.getElementById("flow-next");
   const services = ["apple", "spotify", "youtube", "amazon"].map((key) => ({
     link: document.getElementById("flow-" + key), key: key + "Url"
   }));
@@ -161,8 +159,6 @@
       if (url) link.href = url;
       else link.removeAttribute("href");
     }
-    if (prev) prev.disabled = i === 0;
-    if (next) next.disabled = i === maxIndex();
     if (countEl) {
       const c = `${i + 1} / ${items.length}`;
       if (countEl.textContent !== c) countEl.textContent = c;
@@ -261,9 +257,6 @@
     { passive: false }
   );
 
-  prev?.addEventListener("click", () => moveTo(Math.round(target) - 1));
-  next?.addEventListener("click", () => moveTo(Math.round(target) + 1));
-
   document.addEventListener("keydown", (e) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
@@ -288,7 +281,5 @@
   new ResizeObserver(layout).observe(wrap);
 
   document.querySelector(".filters").hidden = false;
-  const controls = document.querySelector(".flow-controls");
-  if (controls) controls.hidden = false;
   set(all);
 })();

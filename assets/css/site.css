@@ -197,21 +197,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 14px;
   letter-spacing: 0.04em;
 }
-.flow-controls {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 6px;
-}
-.flow-controls button {
-  padding: 6px 10px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.flow-controls button:hover:enabled { color: var(--ink); text-decoration: underline; }
-.flow-controls button:disabled { opacity: 0.45; cursor: default; }
 .flow-count {
+  margin: 8px 0 0;
   font-size: 12px;
   letter-spacing: 0.22em;
   color: var(--faint);
@@ -768,7 +755,7 @@ footer {
   .flow-meta { padding-top: 4px; }
   .flow-title { font-size: 22px; }
   .flow-sub { font-size: 11px; }
-  .flow-controls { margin-top: 0; }
+  .flow-count { margin-top: 0; }
   .flow-links { margin-top: 6px; }
   .flow-links .btn { padding: 8px 14px; font-size: 10px; }
 }

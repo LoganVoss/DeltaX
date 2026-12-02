@@ -213,11 +213,7 @@ def build_index() -> None:
     <div class="flow-meta">
       <h1 class="flow-title" id="flow-title" aria-live="polite">{esc(latest['title'])}</h1>
       <p class="flow-sub" id="flow-sub">{kind} · {release_date} · {esc(latest['genre'])} · {tracks}</p>
-      <div class="flow-controls" hidden>
-        <button type="button" id="flow-prev" aria-label="Previous release">Previous</button>
-        <span class="flow-count" id="flow-count"></span>
-        <button type="button" id="flow-next" aria-label="Next release">Next</button>
-      </div>
+      <p class="flow-count" id="flow-count">{len(slim)} / {len(slim)}</p>
       <div class="flow-links">
         {''.join(links)}
       </div>
@@ -498,11 +494,12 @@ def build_meta() -> None:
 <text x="16" y="22" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="0.08em" fill="#1d1d1f">DX</text>
 </svg>""",
     )
+    missing_page_message = "this doesn't exist (yet)"
     write(
         ROOT / "404.html",
         f"""{head(
             "Page not found | DeltaX",
-            "This page is not in the DeltaX catalog.",
+            missing_page_message,
             "404.html",
             "assets/img/about/mural.jpg",
             prefix="/",
@@ -511,7 +508,7 @@ def build_meta() -> None:
 {nav("", "/")}
 <main class="section">
   <p class="eyebrow">404</p>
-  <h1>Not in the library.</h1>
+  <h1>{missing_page_message}</h1>
   <p class="lede"><a href="/">Back to the catalog.</a></p>
 </main>
 {foot("/")}
