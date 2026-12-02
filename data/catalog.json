@@ -1,5 +1,251 @@
 [
   {
+    "id": 6838387790,
+    "slug": "freefall-6838387790",
+    "title": "Freefall",
+    "fullTitle": "Freefall",
+    "kind": "album",
+    "tracks": 12,
+    "releaseDate": "2026-11-27",
+    "year": "2026",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/freefall/6838387790",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/54/a8/9854a8c0-1ba4-b05f-a4c7-8a291c87f4e7/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6838387790.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Ad Astra",
+        "ms": 120000,
+        "appleUrl": "https://music.apple.com/us/album/ad-astra/6838387790?i=6838387791",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/d8/81/dcd88121-bf2d-fb8b-840b-e66ef03051d0/mzaf_17519905902454780398.plus.aac.p.m4a"
+      },
+      {
+        "n": 2,
+        "title": "Bangladesh",
+        "ms": 129778,
+        "appleUrl": "https://music.apple.com/us/album/bangladesh/6838387790?i=6838387792",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/02/91/37029132-01ca-4485-8a9d-901b135b8920/mzaf_5911628084752693100.plus.aac.p.m4a"
+      },
+      {
+        "n": 3,
+        "title": "Dominate",
+        "ms": 229714,
+        "appleUrl": "https://music.apple.com/us/album/dominate/6838387790?i=6838387793",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/60/95/01609584-3d21-3552-1369-9a62e2115cf4/mzaf_13980583788255695719.plus.aac.p.m4a"
+      },
+      {
+        "n": 4,
+        "title": "Dotz",
+        "ms": 127742,
+        "appleUrl": "https://music.apple.com/us/album/dotz/6838387790?i=6838387794",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/67/bc/3c67bc38-7f21-c990-1e58-411c7fd6bb0a/mzaf_12568434664780333914.plus.aac.p.m4a"
+      },
+      {
+        "n": 5,
+        "title": "Garden of Eden",
+        "ms": 155862,
+        "appleUrl": "https://music.apple.com/us/album/garden-of-eden/6838387790?i=6838387795",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/15/e3/a215e361-b9a8-928a-8868-33bd6f542a60/mzaf_14687919195977669663.plus.aac.p.m4a"
+      },
+      {
+        "n": 6,
+        "title": "Hyperblaze",
+        "ms": 164032,
+        "appleUrl": "https://music.apple.com/us/album/hyperblaze/6838387790?i=6838387796",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/41/ce/d441ce92-d6c9-1ce4-b953-e0b30bafb59f/mzaf_2309942538163087575.plus.aac.p.m4a"
+      },
+      {
+        "n": 7,
+        "title": "Mirror's Edge",
+        "ms": 111724,
+        "appleUrl": "https://music.apple.com/us/album/mirrors-edge/6838387790?i=6838387797",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/64/2d/bb642d45-f58d-2bed-571a-7958ce2df7ef/mzaf_14631941124623459278.plus.aac.p.m4a"
+      },
+      {
+        "n": 8,
+        "title": "Pacific Blizzard",
+        "ms": 188444,
+        "appleUrl": "https://music.apple.com/us/album/pacific-blizzard/6838387790?i=6838387798",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/ba/af/02baaf7f-3e3d-53bc-c159-584d02bc4dbf/mzaf_10881135176614458210.plus.aac.p.m4a"
+      },
+      {
+        "n": 9,
+        "title": "Palatial Consciousness",
+        "ms": 120000,
+        "appleUrl": "https://music.apple.com/us/album/palatial-consciousness/6838387790?i=6838387799",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/1d/57/5d1d570b-9c61-8df2-363e-17d70bfb8861/mzaf_2342718961480692881.plus.aac.p.m4a"
+      },
+      {
+        "n": 10,
+        "title": "Peace Prosperity",
+        "ms": 232714,
+        "appleUrl": "https://music.apple.com/us/album/peace-prosperity/6838387790?i=6838387800",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/f2/9a/e1f29a11-55e8-d4c1-40e0-8e25f0498811/mzaf_16367467013155032552.plus.aac.p.m4a"
+      },
+      {
+        "n": 11,
+        "title": "Stream of Consciousness",
+        "ms": 209280,
+        "appleUrl": "https://music.apple.com/us/album/stream-of-consciousness/6838387790?i=6838387801",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/e7/10/d6e7100d-975c-327a-157a-310c1206424a/mzaf_3421596300024437322.plus.aac.p.m4a"
+      },
+      {
+        "n": 12,
+        "title": "Ultraviolet",
+        "ms": 97714,
+        "appleUrl": "https://music.apple.com/us/album/ultraviolet/6838387790?i=6838387802",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/8d/bf/928dbf06-0af1-2da0-62fd-8f5b5c45dc1c/mzaf_107930907855102621.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_nDd4nsDP8-XsBqruXa16pyI-LxWSbJoZ0",
+    "spotifyUrl": "https://open.spotify.com/album/3INdT5nRJbRYjJX1HdsF2v",
+    "amazonUrl": "https://music.amazon.com/albums/B0HSMQZ6W3"
+  },
+  {
+    "id": 6832423820,
+    "slug": "xxx-6832423820",
+    "title": "XXX",
+    "fullTitle": "XXX",
+    "kind": "album",
+    "tracks": 17,
+    "releaseDate": "2026-11-01",
+    "year": "2026",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/xxx/6832423820",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/18/d4/2e18d436-0e3a-4c3e-60f0-accfa73fbe51/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6832423820.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Arch Angel",
+        "ms": 138462,
+        "appleUrl": "https://music.apple.com/us/album/arch-angel/6832423820?i=6832423821",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/5a/e9/205ae9af-f153-848a-da64-510bf1a7ef30/mzaf_9938253883881615749.plus.aac.p.m4a"
+      },
+      {
+        "n": 2,
+        "title": "Aristocrat",
+        "ms": 184889,
+        "appleUrl": "https://music.apple.com/us/album/aristocrat/6832423820?i=6832423822",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/2d/40/7f2d4075-85fb-3e4c-ecc1-e78abb55ca32/mzaf_18077641981358540193.plus.aac.p.m4a"
+      },
+      {
+        "n": 3,
+        "title": "Chakra Ascension",
+        "ms": 259000,
+        "appleUrl": "https://music.apple.com/us/album/chakra-ascension/6832423820?i=6832423823",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/2b/e8/272be887-a662-8e0a-0f64-97fdcef33dd4/mzaf_11335802991820730530.plus.aac.p.m4a"
+      },
+      {
+        "n": 4,
+        "title": "Electromagnetic",
+        "ms": 133333,
+        "appleUrl": "https://music.apple.com/us/album/electromagnetic/6832423820?i=6832423824",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/10/25/a510259e-7a4b-ad4b-4ab7-75ec0b1bf4ec/mzaf_10676400038437010712.plus.aac.p.m4a"
+      },
+      {
+        "n": 5,
+        "title": "Glowing Hot",
+        "ms": 123871,
+        "appleUrl": "https://music.apple.com/us/album/glowing-hot/6832423820?i=6832423825",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/21/92/432192a1-1704-c29b-c57b-e8c466e60ba7/mzaf_4080785680226898632.plus.aac.p.m4a"
+      },
+      {
+        "n": 6,
+        "title": "Good Luck",
+        "ms": 164571,
+        "appleUrl": "https://music.apple.com/us/album/good-luck/6832423820?i=6832423826",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/1b/c2/841bc26a-954b-c9a6-31ad-8a41d272dd12/mzaf_11326525930596372617.plus.aac.p.m4a"
+      },
+      {
+        "n": 7,
+        "title": "ido",
+        "ms": 160889,
+        "appleUrl": "https://music.apple.com/us/album/ido/6832423820?i=6832424037",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/c5/d9/94c5d97e-e031-d68c-1ce1-8e4b5377b6d4/mzaf_4356939209228755260.plus.aac.p.m4a"
+      },
+      {
+        "n": 8,
+        "title": "Mardi Gras",
+        "ms": 169091,
+        "appleUrl": "https://music.apple.com/us/album/mardi-gras/6832423820?i=6832424038",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/e2/c0/9ee2c0a0-7304-74e9-1679-5ab39e162347/mzaf_17823388172888390629.plus.aac.p.m4a"
+      },
+      {
+        "n": 9,
+        "title": "Moon Alien",
+        "ms": 200000,
+        "appleUrl": "https://music.apple.com/us/album/moon-alien/6832423820?i=6832424039",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/dd/ab/99ddab04-15a4-7aac-5913-871223e61bc6/mzaf_10851510446608913064.plus.aac.p.m4a"
+      },
+      {
+        "n": 10,
+        "title": "RAGE R\u2605CKSTAR",
+        "ms": 208607,
+        "appleUrl": "https://music.apple.com/us/album/rage-r-ckstar/6832423820?i=6832424040",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/79/ab/7979abf6-2756-c2ec-9f8a-3179b194e20e/mzaf_11149208393178128535.plus.aac.p.m4a"
+      },
+      {
+        "n": 11,
+        "title": "Sacred Geometry",
+        "ms": 131351,
+        "appleUrl": "https://music.apple.com/us/album/sacred-geometry/6832423820?i=6832424041",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/5c/4f/375c4f78-77d6-b55b-be35-278eb6523172/mzaf_3651663833470759004.plus.aac.p.m4a"
+      },
+      {
+        "n": 12,
+        "title": "Spyder Bank$",
+        "ms": 142703,
+        "appleUrl": "https://music.apple.com/us/album/spyder-bank%24/6832423820?i=6832424042",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/80/df/fe80dfc2-6bb1-f283-3203-36055a2983bf/mzaf_13831201812696645470.plus.aac.p.m4a"
+      },
+      {
+        "n": 13,
+        "title": "Star Chaser",
+        "ms": 136875,
+        "appleUrl": "https://music.apple.com/us/album/star-chaser/6832423820?i=6832424043",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/cb/81/dccb814c-12ca-e34c-13f2-67a52b2baa66/mzaf_7420649571428135137.plus.aac.p.m4a"
+      },
+      {
+        "n": 14,
+        "title": "Tomb Raider",
+        "ms": 141818,
+        "appleUrl": "https://music.apple.com/us/album/tomb-raider/6832423820?i=6832424044",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/b8/72/c7b8727b-3792-2a5b-0be2-7ffdb96f64c8/mzaf_3188511118185662544.plus.aac.p.m4a"
+      },
+      {
+        "n": 15,
+        "title": "Tornado",
+        "ms": 207429,
+        "appleUrl": "https://music.apple.com/us/album/tornado/6832423820?i=6832424045",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/ff/64/59ff6438-db4e-3074-3d4b-b895de0efd6a/mzaf_5605585536353571121.plus.aac.p.m4a"
+      },
+      {
+        "n": 16,
+        "title": "UWU",
+        "ms": 161143,
+        "appleUrl": "https://music.apple.com/us/album/uwu/6832423820?i=6832424046",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/b7/0f/e0b70fcb-ef50-0e6d-6695-8b05e383f407/mzaf_17991889501397899114.plus.aac.p.m4a"
+      },
+      {
+        "n": 17,
+        "title": "White Rabbit",
+        "ms": 147273,
+        "appleUrl": "https://music.apple.com/us/album/white-rabbit/6832423820?i=6832424047",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/a9/81/31a98149-c78d-314b-ce7a-a3af5a273dbd/mzaf_7324692907962211974.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_mKNlQ15bgK8rVNoQVAWM4kRQuyVJeLSsQ",
+    "spotifyUrl": "https://open.spotify.com/album/7al3C6DYQQnrId7fMDzVA5"
+  },
+  {
     "id": 6822006321,
     "slug": "serendipity-and-synchronicity-6822006321",
     "title": "Serendipity & Synchronicity",
@@ -557,6 +803,34 @@
     ]
   },
   {
+    "id": 6791451188,
+    "slug": "venus-6791451188",
+    "title": "Venus",
+    "fullTitle": "Venus - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-07-16",
+    "year": "2026",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/venus-single/6791451188",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/14/25/66142566-aa9e-110b-2e28-84e23854e4f4/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6791451188.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Venus",
+        "ms": 108896,
+        "appleUrl": "https://music.apple.com/us/album/venus/6791451188?i=6791451189",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/bf/74/cabf74bb-5c37-21a6-4c57-488ddde4627e/mzaf_14526102715767986725.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_ljOmLbl85aQHQYRzc9tRlSIyDDSlunK4U",
+    "spotifyUrl": "https://open.spotify.com/album/4HRv29556hHMkIW4YcFW7w"
+  },
+  {
     "id": 6791444858,
     "slug": "electric-6791444858",
     "title": "Electric",
@@ -609,6 +883,34 @@
     ]
   },
   {
+    "id": 6772044311,
+    "slug": "secrets-6772044311",
+    "title": "Secrets",
+    "fullTitle": "Secrets - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-06-04",
+    "year": "2026",
+    "genre": "Electronica",
+    "appleUrl": "https://music.apple.com/us/album/secrets-single/6772044311",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/33/c1/a633c10a-f4c5-ffe0-5c5e-e645ce713ec7/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6772044311.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Secrets",
+        "ms": 165000,
+        "appleUrl": "https://music.apple.com/us/album/secrets/6772044311?i=6772044312",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b5/5f/04b55f9e-21a3-1784-fb5e-179b126cd22f/mzaf_2134993395538754556.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_nbqkukPNCTBg4IgTx_yIZjjH3hSOtqq2o",
+    "spotifyUrl": "https://open.spotify.com/album/16IgIddK2RvJhe5vy4yl1m"
+  },
+  {
     "id": 6772309368,
     "slug": "rock-my-world-6772309368",
     "title": "Rock My World",
@@ -659,6 +961,90 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/7a/a8/1f7aa86b-22ec-b5d0-4679-28e22a162df3/mzaf_11289784244081200974.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 6772291020,
+    "slug": "pattern-recognition-6772291020",
+    "title": "Pattern Recognition",
+    "fullTitle": "Pattern Recognition - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-06-01",
+    "year": "2026",
+    "genre": "Electronica",
+    "appleUrl": "https://music.apple.com/us/album/pattern-recognition-single/6772291020",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/ce/9d/4ace9d17-6952-9f68-300d-0e7ac93c2073/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6772291020.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Pattern Recognition",
+        "ms": 128824,
+        "appleUrl": "https://music.apple.com/us/album/pattern-recognition/6772291020?i=6772291021",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/ab/44/16ab4420-97b0-65d8-d879-6da606e46c4b/mzaf_4838818285751281543.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_l-n9sB4UWd4JBT1nVF90plb4jWlDoVjRQ",
+    "spotifyUrl": "https://open.spotify.com/album/5PV2A3avEWUwlcIPVpOvkJ"
+  },
+  {
+    "id": 6772159045,
+    "slug": "only-one-6772159045",
+    "title": "Only One",
+    "fullTitle": "Only One - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-05-30",
+    "year": "2026",
+    "genre": "House",
+    "appleUrl": "https://music.apple.com/us/album/only-one-single/6772159045",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/36/51/5c3651df-706c-426a-9a07-0e5949dcd438/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6772159045.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Only One",
+        "ms": 104000,
+        "appleUrl": "https://music.apple.com/us/album/only-one/6772159045?i=6772159046",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/08/ce/7508cece-22b9-ffe0-6d13-6ae69f7cd426/mzaf_2047476987852252086.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_lOhJidLQaC3qBngq7j9dnhazVR-y9-UNc",
+    "spotifyUrl": "https://open.spotify.com/album/7pourPOlHDwupRAweCCIor"
+  },
+  {
+    "id": 6774540080,
+    "slug": "love-6774540080",
+    "title": "Love",
+    "fullTitle": "Love - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-05-29",
+    "year": "2026",
+    "genre": "Jungle/Drum'n'bass",
+    "appleUrl": "https://music.apple.com/us/album/love-single/6774540080",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/2c/0e/2f2c0e22-e0ef-b16c-4bb3-f54d1ec612bd/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6774540080.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Love",
+        "ms": 94880,
+        "appleUrl": "https://music.apple.com/us/album/love/6774540080?i=6774540081",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/72/b8/3172b8f6-87bc-6dbc-816d-86818f3fd4d5/mzaf_5209101562388097518.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_lvslNXBcqa3BS2qIvhOq0PStqr0SVHz9s",
+    "spotifyUrl": "https://open.spotify.com/album/7DOWQfzQO1t8WCW8QP7AWD"
   },
   {
     "id": 6772285531,
@@ -989,6 +1375,34 @@
     ]
   },
   {
+    "id": 6772283890,
+    "slug": "angel-storm-6772283890",
+    "title": "Angel Storm",
+    "fullTitle": "Angel Storm - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-05-23",
+    "year": "2026",
+    "genre": "Techno",
+    "appleUrl": "https://music.apple.com/us/album/angel-storm-single/6772283890",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/75/9b/e3759bb6-8d3c-dbc5-d959-0ee5c0253b39/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6772283890.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Angel Storm",
+        "ms": 152500,
+        "appleUrl": "https://music.apple.com/us/album/angel-storm/6772283890?i=6772283891",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/51/69/335169d4-f4bf-b42e-7fd5-6c09be31fe54/mzaf_5023179201832188130.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_mu97U4WzWV2BTshYAS07KmJOglsZatHkU",
+    "spotifyUrl": "https://open.spotify.com/album/62ASV1XIQOjit9v8nM5pLg"
+  },
+  {
     "id": 6774519436,
     "slug": "angel-numbers-333-6774519436",
     "title": "Angel Numbers (333)",
@@ -1228,6 +1642,62 @@
     ]
   },
   {
+    "id": 6766485810,
+    "slug": "levels-6766485810",
+    "title": "Levels",
+    "fullTitle": "Levels - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-05-11",
+    "year": "2026",
+    "genre": "Downtempo",
+    "appleUrl": "https://music.apple.com/us/album/levels-single/6766485810",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/74/1b/42741bbe-f2e3-45f5-f2b5-d181ac21919a/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6766485810.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Levels",
+        "ms": 190435,
+        "appleUrl": "https://music.apple.com/us/album/levels/6766485810?i=6766485811",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/e1/ee/81e1ee8e-77c4-0730-7612-c7f99aadf0fe/mzaf_13883449259983131487.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_m2FMEvTHPoW7KqnBM-pxPghr4TynGAZ30",
+    "spotifyUrl": "https://open.spotify.com/album/5SEQi8K3Xs1JsmUsU4Qgbr"
+  },
+  {
+    "id": 1896362560,
+    "slug": "take-it-1896362560",
+    "title": "Take It",
+    "fullTitle": "Take It - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-05-10",
+    "year": "2026",
+    "genre": "Latin Jazz",
+    "appleUrl": "https://music.apple.com/us/album/take-it-single/1896362560",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/92/cb/7b92cb47-ded6-4773-1a45-8354344042d9/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1896362560.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Take It",
+        "ms": 192000,
+        "appleUrl": "https://music.apple.com/us/album/take-it/1896362560?i=6767057945",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/ec/cb/77eccb52-28da-d1eb-fe0c-577ad238424d/mzaf_4899457910630520451.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_nDuSlCrHkIMM0Cmf2vvoRThuj2mIscSVQ",
+    "spotifyUrl": "https://open.spotify.com/album/1wYnSplEMdukXAZh5XjBNV"
+  },
+  {
     "id": 1896229649,
     "slug": "my-world-1896229649",
     "title": "My World",
@@ -1280,6 +1750,34 @@
     ]
   },
   {
+    "id": 6768099431,
+    "slug": "from-california-with-love-6768099431",
+    "title": "From California With Love",
+    "fullTitle": "From California With Love - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-05-06",
+    "year": "2026",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/from-california-with-love-single/6768099431",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/d2/4e/cfd24e2b-7d52-9f65-cab0-401713d3f725/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/6768099431.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "From California With Love",
+        "ms": 190328,
+        "appleUrl": "https://music.apple.com/us/album/from-california-with-love/6768099431?i=6768099432",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/e3/95/80e395e5-a253-e466-ce9e-556d3920ff5f/mzaf_7377258798294633560.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_nYXquSz7CCIBPpQqs_2Vk6FUMlomFN1Og",
+    "spotifyUrl": "https://open.spotify.com/album/7pD5MJPPa8OB9RgpJrKDrA"
+  },
+  {
     "id": 6766808179,
     "slug": "time-crisis-6766808179",
     "title": "Time Crisis",
@@ -1306,6 +1804,34 @@
     ]
   },
   {
+    "id": 1895587087,
+    "slug": "trumpets-in-barcelona-1895587087",
+    "title": "Trumpets In Barcelona",
+    "fullTitle": "Trumpets In Barcelona - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-05-03",
+    "year": "2026",
+    "genre": "Latin",
+    "appleUrl": "https://music.apple.com/us/album/trumpets-in-barcelona-single/1895587087",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/f9/f7/fdf9f7f0-8bc3-5e2a-8850-ced5909734ff/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1895587087.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Trumpets In Barcelona",
+        "ms": 156774,
+        "appleUrl": "https://music.apple.com/us/album/trumpets-in-barcelona/1895587087?i=6763985707",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/7c/7b/447c7bab-864a-7516-8832-79fad4f91bb1/mzaf_6924498570268650723.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_n0Dy0kQ-cSEo4BeYAsTINSKfw692lsAZE",
+    "spotifyUrl": "https://open.spotify.com/album/1XakmgC0h5MODqyZiYtNBz"
+  },
+  {
     "id": 1895937322,
     "slug": "seduction-love-spells-1895937322",
     "title": "Seduction (Love Spells)",
@@ -1330,6 +1856,34 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/0a/84/5c0a844c-ff2e-aa26-78de-ea40a94c4ae9/mzaf_9437521933907171888.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1895848863,
+    "slug": "jamaica-1895848863",
+    "title": "Jamaica",
+    "fullTitle": "Jamaica - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2026-05-01",
+    "year": "2026",
+    "genre": "Latin",
+    "appleUrl": "https://music.apple.com/us/album/jamaica-single/1895848863",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/30/44/1f3044b7-c415-8543-e20e-474d3dc7df85/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1895848863.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2026 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Jamaica",
+        "ms": 139636,
+        "appleUrl": "https://music.apple.com/us/album/jamaica/1895848863?i=6764610376",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/c2/07/8ec207e4-d6e9-759c-042f-0b80b3de511b/mzaf_16273885983560453781.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_mll742tDT_WXk5qT0Szq-Dtk99eo1vJAM",
+    "spotifyUrl": "https://open.spotify.com/album/6b99qIhvhh7Y0o429UkSxG"
   },
   {
     "id": 1895373850,
@@ -3025,6 +3579,34 @@
     ]
   },
   {
+    "id": 1860383248,
+    "slug": "clubber-s-delight-1860383248",
+    "title": "Clubber's Delight",
+    "fullTitle": "Clubber's Delight - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2025-12-10",
+    "year": "2025",
+    "genre": "Funk",
+    "appleUrl": "https://music.apple.com/us/album/clubbers-delight-single/1860383248",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/c2/c2/51c2c272-a6c3-c990-3a29-80ee67fa2900/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1860383248.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Clubber's Delight",
+        "ms": 153931,
+        "appleUrl": "https://music.apple.com/us/album/clubbers-delight/1860383248?i=1860383339",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/fa/bd/11fabd7d-a1d3-0760-965c-d8841d03fc20/mzaf_1681341106247256667.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_nYomAHgz-q2lK6TzpwoxRh4ak6D7hOWBo",
+    "spotifyUrl": "https://open.spotify.com/album/00jcPn6x2jdtV88nQizHXD"
+  },
+  {
     "id": 1859763065,
     "slug": "d-j-vu-1859763065",
     "title": "D\u00e9j\u00e0 Vu",
@@ -3075,6 +3657,34 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ed/91/9fed9119-2587-3574-fec5-25ee099c1565/mzaf_357777151749215905.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1859756021,
+    "slug": "gumball-guts-rolls-royce-1859756021",
+    "title": "Gumball Guts Rolls Royce",
+    "fullTitle": "Gumball Guts Rolls Royce - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2025-12-06",
+    "year": "2025",
+    "genre": "Hip-Hop/Rap",
+    "appleUrl": "https://music.apple.com/us/album/gumball-guts-rolls-royce-single/1859756021",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/4f/9c/084f9c88-0dc6-126b-681f-71d93a69e63c/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1859756021.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Gumball Guts Rolls Royce",
+        "ms": 180000,
+        "appleUrl": "https://music.apple.com/us/album/gumball-guts-rolls-royce/1859756021?i=1859756022",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/b7/46/fbb746f5-0a86-e0c7-cdc5-d0f0413d5e8f/mzaf_9520839589517897990.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_ltNTvyDJ-75l7d88HE5uxCsAduOISHzWg",
+    "spotifyUrl": "https://open.spotify.com/album/3Rn8MOyBFUL8J5jRyETS2e"
   },
   {
     "id": 1859144498,
@@ -3207,6 +3817,34 @@
     ]
   },
   {
+    "id": 1858430255,
+    "slug": "welcome-2-the-party-1858430255",
+    "title": "Welcome 2 The Party",
+    "fullTitle": "Welcome 2 The Party - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2025-12-03",
+    "year": "2025",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/welcome-2-the-party-single/1858430255",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/4f/5e/1b4f5eae-e919-246d-4ac8-8c4ec57cbad2/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1858430255.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Welcome 2 The Party",
+        "ms": 142941,
+        "appleUrl": "https://music.apple.com/us/album/welcome-2-the-party/1858430255?i=1858430361",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/ec/03/53ec036a-8e5d-696d-71bf-7f025477231e/mzaf_9842348404302787813.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_k9zR-JgrKQVhMRmgKHA9CVp6D3XkTnYkA",
+    "spotifyUrl": "https://open.spotify.com/album/73a6u2gmrrwVgTt8QIkM0E"
+  },
+  {
     "id": 1858414026,
     "slug": "sunrise-1858414026",
     "title": "Sunrise",
@@ -3231,6 +3869,61 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/fd/c2/3bfdc24e-ec0d-df7c-0234-6a81b228faac/mzaf_7572436057662167995.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1858850239,
+    "slug": "heart-couldn-t-sleep-1858850239",
+    "title": "Heart Couldn't Sleep",
+    "fullTitle": "Heart Couldn't Sleep - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2025-12-01",
+    "year": "2025",
+    "genre": "Electronica",
+    "appleUrl": "https://music.apple.com/us/album/heart-couldnt-sleep-single/1858850239",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/61/65/6761657c-240b-38e1-6160-91200e481e70/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1858850239.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Heart Couldn't Sleep",
+        "ms": 96000,
+        "appleUrl": "https://music.apple.com/us/album/heart-couldnt-sleep/1858850239?i=1858850241",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/8a/15/ae8a15f4-1c35-a44b-5048-0eb2f1de2a3f/mzaf_7324298094610622008.plus.aac.p.m4a"
+      }
+    ],
+    "spotifyUrl": "https://open.spotify.com/album/4O4uoGwgoNNWnCxEG5pyHp"
+  },
+  {
+    "id": 1860244197,
+    "slug": "eden-1860244197",
+    "title": "Eden",
+    "fullTitle": "Eden - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2025-12-01",
+    "year": "2025",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/eden-single/1860244197",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/0e/b3/0d0eb3e9-b8ea-24a6-9214-2c7d65ddb19f/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1860244197.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Eden",
+        "ms": 140952,
+        "appleUrl": "https://music.apple.com/us/album/eden/1860244197?i=1860244199",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/46/f1/9f46f1e5-28f9-f5a3-5981-b0968e9d35f3/mzaf_12880015995815149177.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_n5uH4aiFq1b3RLtBSoUkhr6tUIaNalPQA",
+    "spotifyUrl": "https://open.spotify.com/album/250XFXOSpsfEmhtuWAw1gp"
   },
   {
     "id": 1857250942,
@@ -3335,6 +4028,62 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/7b/16/457b16e1-71d6-93dd-98b8-8311709695c4/mzaf_17806657482210541808.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1855963811,
+    "slug": "beacon-1855963811",
+    "title": "Beacon",
+    "fullTitle": "Beacon - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2025-11-17",
+    "year": "2025",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/beacon-single/1855963811",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/60/e9/6460e95e-76eb-b430-3391-ef198d2482f8/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1855963811.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Beacon",
+        "ms": 157674,
+        "appleUrl": "https://music.apple.com/us/album/beacon/1855963811?i=1855963812",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/8a/84/ad8a841e-d52a-34ce-c1cf-88bcbdeb9643/mzaf_6177460655222182409.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_m0C3bzbtmqcVWnDJG0X94mi2eLh2V3IhY",
+    "spotifyUrl": "https://open.spotify.com/album/3YYG2xOAGOw3DocFL3kcto"
+  },
+  {
+    "id": 1856188671,
+    "slug": "sacrifice-1856188671",
+    "title": "Sacrifice",
+    "fullTitle": "Sacrifice - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2025-11-17",
+    "year": "2025",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/sacrifice-single/1856188671",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/c3/c1/a0c3c161-8e5c-8233-272c-970369675614/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1856188671.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Sacrifice",
+        "ms": 175238,
+        "appleUrl": "https://music.apple.com/us/album/sacrifice/1856188671?i=1856188672",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/f7/4a/55f74aa3-620a-274a-7b52-afaa665806c4/mzaf_12799162502873085638.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_kAgKvHzFXhnB0gsi_25eI63I3Qrvy9hWU",
+    "spotifyUrl": "https://open.spotify.com/album/6Pzo6QiThUmEbLyD6Dn87j"
   },
   {
     "id": 1853481849,
@@ -3703,6 +4452,34 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/9c/30/999c30bb-be4d-d09b-311c-7964538844ef/mzaf_18431969759350792036.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1839052060,
+    "slug": "soul-ties-1839052060",
+    "title": "Soul Ties",
+    "fullTitle": "Soul Ties - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2025-09-15",
+    "year": "2025",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/soul-ties-single/1839052060",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/2b/5d/ea2b5d53-05e9-7b93-cfed-14db5fc4ffca/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1839052060.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Soul Ties",
+        "ms": 189268,
+        "appleUrl": "https://music.apple.com/us/album/soul-ties/1839052060?i=1839052061",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/1f/78/531f78bd-cffc-f583-297b-a162badb7a5c/mzaf_3211009595548618289.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_kxWtc88WNWnKCyWTAxS_yi1L8wMDuuUIg",
+    "spotifyUrl": "https://open.spotify.com/album/0epKub3l0sxZe9REvjQLET"
   },
   {
     "id": 1838338332,
@@ -4437,6 +5214,41 @@
     ]
   },
   {
+    "id": 1796101705,
+    "slug": "trip-1796101705",
+    "title": "Trip",
+    "fullTitle": "Trip - Single",
+    "kind": "single",
+    "tracks": 2,
+    "releaseDate": "2025-02-07",
+    "year": "2025",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/trip-single/1796101705",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/3e/e5/c73ee51d-09e1-8731-c61e-5f4d2e9a8873/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1796101705.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Trip",
+        "ms": 135000,
+        "appleUrl": "https://music.apple.com/us/album/trip/1796101705?i=1796101706",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/37/e5/db37e5c6-93c0-7b3e-3ed2-96e00cca85d2/mzaf_17736082717591152120.plus.aac.p.m4a"
+      },
+      {
+        "n": 2,
+        "title": "Trip (Sped Up)",
+        "ms": 108623,
+        "appleUrl": "https://music.apple.com/us/album/trip-sped-up/1796101705?i=1796101707",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/ca/7b/19ca7b28-e250-23f8-f615-3164fe027b1f/mzaf_6287551099560388762.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_koJ82ZvLgKlk_NcGoKa5WFNDXC4kQi41E",
+    "spotifyUrl": "https://open.spotify.com/album/7vYKfZJnGhgJYkqG5DkLwh"
+  },
+  {
     "id": 1794389079,
     "slug": "end-game-1794389079",
     "title": "End Game",
@@ -4960,6 +5772,34 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/f4/f4/33f4f45e-975a-7993-8ef4-e7a68fdc98dd/mzaf_1299967528633812225.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1830852164,
+    "slug": "moon-drop-1830852164",
+    "title": "Moon Drop",
+    "fullTitle": "Moon Drop - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2024-10-17",
+    "year": "2024",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/moon-drop-single/1830852164",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/a9/81/a2a9814f-492e-636e-2cf3-99d5525dbf56/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1830852164.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Moon Drop",
+        "ms": 154839,
+        "appleUrl": "https://music.apple.com/us/album/moon-drop/1830852164?i=1830852165",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/e8/59/3be85995-1780-da1a-ee84-b6bcfdfee8d1/mzaf_13483871505517510780.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_lvzSaLZ1wovgqBGXvt3U7JbFfJrjNmim0",
+    "spotifyUrl": "https://open.spotify.com/album/77s3gaybqE7ElZZk3NGSVP"
   },
   {
     "id": 1830853047,
@@ -6089,6 +6929,34 @@
     ]
   },
   {
+    "id": 1830801950,
+    "slug": "sparkle-1830801950",
+    "title": "Sparkle",
+    "fullTitle": "Sparkle - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2024-03-25",
+    "year": "2024",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/sparkle-single/1830801950",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/68/f8/8468f8b4-0a41-7882-6b2d-99456c82d4bf/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1830801950.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Sparkle",
+        "ms": 124800,
+        "appleUrl": "https://music.apple.com/us/album/sparkle/1830801950?i=1830801951",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/2b/b6/e52bb6ca-2020-94b3-e5f2-8b4bcb29ff25/mzaf_7864867245688772316.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_kD3UORxlrKj4RrKA9-2Qx_Wqh2p0OOKUg",
+    "spotifyUrl": "https://open.spotify.com/album/0dgrl9t5u6BlFaoc0OlZpV"
+  },
+  {
     "id": 1830708573,
     "slug": "noble-1830708573",
     "title": "Noble",
@@ -6552,6 +7420,34 @@
     ]
   },
   {
+    "id": 1830725767,
+    "slug": "loaded-gun-1830725767",
+    "title": "Loaded Gun",
+    "fullTitle": "Loaded Gun - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2023-10-07",
+    "year": "2023",
+    "genre": "Jazz",
+    "appleUrl": "https://music.apple.com/us/album/loaded-gun-single/1830725767",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/b3/36/78b336d4-bba6-abf3-b777-9ec06d87ff8e/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1830725767.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Loaded Gun",
+        "ms": 277333,
+        "appleUrl": "https://music.apple.com/us/album/loaded-gun/1830725767?i=1830725768",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/a3/d0/31a3d03d-971f-6fa1-532a-d39bf24df0be/mzaf_2253718910323720286.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_lvcSJ7Rym1ydz3oopDsA0rQbl2Ghf8apY",
+    "spotifyUrl": "https://open.spotify.com/album/3BWNQzFyeH0s2RzqIlMfZy"
+  },
+  {
     "id": 1831142489,
     "slug": "parallels-1831142489",
     "title": "Parallels",
@@ -6896,6 +7792,62 @@
     ]
   },
   {
+    "id": 1830699103,
+    "slug": "star-eyes-1830699103",
+    "title": "Star Eyes",
+    "fullTitle": "Star Eyes - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2023-08-31",
+    "year": "2023",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/star-eyes-single/1830699103",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/06/10/2e061008-9021-bee2-e285-1a93d08fb7c6/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1830699103.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Star Eyes",
+        "ms": 208696,
+        "appleUrl": "https://music.apple.com/us/album/star-eyes/1830699103?i=1830699104",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/6c/81/636c816c-d331-e3b3-8984-fa55b1bff885/mzaf_3252042245154615066.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_kYqOky7wlJOM17_YmVpqELbC7vw2G9xSc",
+    "spotifyUrl": "https://open.spotify.com/album/7CyLoeoticT7kjLsGwdprq"
+  },
+  {
+    "id": 1830699343,
+    "slug": "dune-1830699343",
+    "title": "Dune",
+    "fullTitle": "Dune - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2023-08-23",
+    "year": "2023",
+    "genre": "Electronica",
+    "appleUrl": "https://music.apple.com/us/album/dune-single/1830699343",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/4d/f0/454df00d-50a9-c658-b946-b68edbc4088e/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1830699343.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Dune",
+        "ms": 357209,
+        "appleUrl": "https://music.apple.com/us/album/dune/1830699343?i=1830699344",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/12/f3/3212f3d7-9e91-6851-e61a-06bce5c01783/mzaf_14213513887724377873.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_mNDzZbD_CVJPvhiq5oZCQKOS-22OrZywI",
+    "spotifyUrl": "https://open.spotify.com/album/4cwVsNrAnX655DSLlPHVN7"
+  },
+  {
     "id": 1703394447,
     "slug": "amanecer-1703394447",
     "title": "Amanecer",
@@ -6918,6 +7870,32 @@
         "ms": 261600,
         "appleUrl": "https://music.apple.com/us/album/amanecer/1703394447",
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4f/f1/1f/4ff11fdb-72f8-6c7e-43e3-e4d24bb20d4b/mzaf_12013477217422274045.plus.aac.p.m4a"
+      }
+    ]
+  },
+  {
+    "id": 1708357492,
+    "slug": "fuel-to-the-flame-1708357492",
+    "title": "Fuel To the Flame",
+    "fullTitle": "Fuel To the Flame - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2023-08-13",
+    "year": "2023",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/fuel-to-the-flame-single/1708357492",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/61/22/fa/6122fa7e-07a1-2661-b11e-43ed0e0c63af/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1708357492.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2023 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Fuel To the Flame",
+        "ms": 156923,
+        "appleUrl": "https://music.apple.com/us/album/fuel-to-the-flame/1708357492?i=1708357494",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f2/8f/83/f28f8336-e4af-dc0c-a87f-be8369f3d9b6/mzaf_1667400300162698479.plus.aac.p.m4a"
       }
     ]
   },
@@ -6946,6 +7924,34 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/ee/d9/9beed91c-9b79-3d57-f900-97d95f187eae/mzaf_14592769518919004974.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1830699109,
+    "slug": "i-am-1830699109",
+    "title": "I AM",
+    "fullTitle": "I AM - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2023-08-08",
+    "year": "2023",
+    "genre": "Downtempo",
+    "appleUrl": "https://music.apple.com/us/album/i-am-single/1830699109",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/b8/87/dfb8873f-9013-663b-58ba-139f45b68d7a/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1830699109.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "I AM",
+        "ms": 208000,
+        "appleUrl": "https://music.apple.com/us/album/i-am/1830699109?i=1830699110",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/3b/c9/f13bc9c6-a989-06b9-8539-e9c3803a02e1/mzaf_18255037482246667811.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_lObTMDYbGClTA8j3gj2KWRk697oZDxq2Y",
+    "spotifyUrl": "https://open.spotify.com/album/2UVq7JAZnDPd6KQR8aPL4x"
   },
   {
     "id": 1830648452,
@@ -6998,6 +8004,34 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/c2/f5/cfc2f58c-8fbf-3787-9c69-6ca29cc35e1d/mzaf_13257760282247559555.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1830682648,
+    "slug": "bloom-1830682648",
+    "title": "Bloom",
+    "fullTitle": "Bloom - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2023-07-27",
+    "year": "2023",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/bloom-single/1830682648",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fb/09/d6fb0998-f279-1231-4a37-c7ef4acd3895/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1830682648.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Bloom",
+        "ms": 179478,
+        "appleUrl": "https://music.apple.com/us/album/bloom/1830682648?i=1830682649",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/e7/28/dae72834-6278-09dd-1aa7-9aa96012269a/mzaf_2338148132416701150.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_n9UKRpeD5ahqoSQ6ToPejRMfAnrmDl-Ew",
+    "spotifyUrl": "https://open.spotify.com/album/4NI4NoZWHqIdTFoGeOB6Nl"
   },
   {
     "id": 1830752196,
@@ -7587,6 +8621,34 @@
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/bb/84/fdbb8401-7bb2-11b8-de1f-c753cec1dcbb/mzaf_15845057637655583445.plus.aac.p.m4a"
       }
     ]
+  },
+  {
+    "id": 1831001380,
+    "slug": "wasting-time-1831001380",
+    "title": "Wasting Time",
+    "fullTitle": "Wasting Time - Single",
+    "kind": "single",
+    "tracks": 1,
+    "releaseDate": "2023-04-23",
+    "year": "2023",
+    "genre": "Dance",
+    "appleUrl": "https://music.apple.com/us/album/wasting-time-single/1831001380",
+    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/af/ba/92afbaf5-f201-6787-555b-17af862012e4/artwork.jpg/1000x1000bb.jpg",
+    "cover": "covers/1831001380.jpg",
+    "explicit": false,
+    "copyright": "\u2117 2025 INFINITE",
+    "country": "USA",
+    "tracklist": [
+      {
+        "n": 1,
+        "title": "Wasting Time",
+        "ms": 167619,
+        "appleUrl": "https://music.apple.com/us/album/wasting-time/1831001380?i=1831001381",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/d6/8e/0ed68e26-2a06-f0f0-f04e-4dc268ababef/mzaf_8758445558442269443.plus.aac.p.m4a"
+      }
+    ],
+    "youtubeUrl": "https://www.youtube.com/playlist?list=OLAK5uy_n3ky97nZawwI35WfSSnMlV2nv9WFVC-mI",
+    "spotifyUrl": "https://open.spotify.com/album/4jgFpY347ForOS0rWtRp7U"
   },
   {
     "id": 1719253445,

@@ -30,7 +30,7 @@ def lookup_albums() -> list[dict]:
         f"?id={ARTIST_ID}&entity=album&limit=200&country=us"
     )
     data = itunes_get(url)
-    return [r for r in data.get("results", []) if r.get("wrapperType") == "collection"]
+    return [r for r in data.get("results", []) if r.get("wrapperType") == "collection" and r.get("artistId") == ARTIST_ID]
 
 
 def search_more() -> list[dict]:
@@ -121,20 +121,21 @@ def normalize(raw: dict) -> dict:
     }
 
 
-def dedupe(items: list[dict]) -> list[dict]:
-    best: dict[str, dict] = {}
-    for item in items:
-        key = re.sub(r"[^a-z0-9]+", "", item["title"].lower())
-        prev = best.get(key)
-        if not prev:
-            best[key] = item
+def merge_catalog(existing: list[dict], fetched: list[dict]) -> list[dict]:
+    # Artist lookups are capped. Keep previously verified releases and service links.
+    by_id = {r["id"]: r.copy() for r in existing}
+
+    def edition(r: dict) -> tuple:
+        return (r["fullTitle"].casefold(), r["releaseDate"], r["tracks"])
+
+    editions = {edition(r) for r in existing}
+    for r in sorted(fetched, key=lambda r: r["id"], reverse=True):
+        if r["id"] in by_id:
             continue
-        # Prefer richer releases, then newer catalog IDs (current storefront listing).
-        score = (item["tracks"], item["id"])
-        prev_score = (prev["tracks"], prev["id"])
-        if score > prev_score:
-            best[key] = item
-    return list(best.values())
+        if edition(r) not in editions:
+            by_id[r["id"]] = r
+            editions.add(edition(r))
+    return sorted(by_id.values(), key=lambda r: r["releaseDate"], reverse=True)
 
 
 def download(url: str, dest: Path) -> bool:
@@ -168,7 +169,7 @@ def fetch_tracks(collection_id: int) -> list[dict]:
                 "n": r.get("trackNumber"),
                 "title": r.get("trackName"),
                 "ms": r.get("trackTimeMillis"),
-                "appleUrl": (r.get("trackViewUrl") or "").split("?")[0],
+                "appleUrl": r.get("trackViewUrl") or "",
                 "preview": r.get("previewUrl") or "",
             }
         )
@@ -180,23 +181,19 @@ def main() -> None:
     print("Looking up artist albums…")
     raw = lookup_albums() + search_more()
     print(f"Raw collections: {len(raw)}")
-    items = dedupe([normalize(r) for r in raw])
-    items.sort(key=lambda x: x["releaseDate"] or "0000", reverse=True)
+    existing = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else []
+    items = merge_catalog(existing, [normalize(r) for r in raw])
     print(f"Unique releases: {len(items)}")
 
     COVERS.mkdir(parents=True, exist_ok=True)
     for i, item in enumerate(items, 1):
         dest = ROOT / "assets" / "img" / item["cover"]
         print(f"[{i}/{len(items)}] {item['title']}")
-        download(item["artworkUrl"], dest)
-        if item["kind"] in {"album", "ep"}:
+        if not download(item["artworkUrl"], dest):
+            raise RuntimeError(f"Could not download cover for {item['title']}")
+        if not item.get("tracklist"):
             item["tracklist"] = fetch_tracks(item["id"])
             time.sleep(0.08)
-        else:
-            # Still grab the single's preview / song link when cheap.
-            tl = fetch_tracks(item["id"])
-            item["tracklist"] = tl
-            time.sleep(0.05)
 
     DATA.parent.mkdir(parents=True, exist_ok=True)
     DATA.write_text(json.dumps(items, indent=2), encoding="utf-8")

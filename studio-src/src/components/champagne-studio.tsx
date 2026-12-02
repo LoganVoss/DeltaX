@@ -2047,8 +2047,8 @@ export function ChampagneStudio() {
             >
               <h1>Your sound just leveled up.</h1>
               <p className="empty-copy">
-                Pick a signature style, compare original and mastered, then
-                download a 24-bit WAV. Everything runs in your browser.
+                Pick a mastering style, compare the result with your original
+                track, and download a 24-bit WAV. Everything runs in your browser.
               </p>
               <div className="empty-actions">
                 <Button
@@ -2056,7 +2056,7 @@ export function ChampagneStudio() {
                   size="lg"
                   onClick={() => fileInputRef.current?.click()}
                 >
-                  <Music2 /> Select Audio
+                  <Music2 /> Select audio
                 </Button>
                 <Button
                   className="demo-button"
@@ -2110,8 +2110,8 @@ export function ChampagneStudio() {
                     </span>
                   </div>
                   {track.demoIndex != null && (
-                    <div className="demo-switch" aria-label="Switch Demo Track">
-                      <span>Switch Demo Track</span>
+                    <div className="demo-switch" aria-label="Switch demo track">
+                      <span>Switch demo track</span>
                       <button
                         type="button"
                         aria-label="Previous demo track"
@@ -2206,7 +2206,7 @@ export function ChampagneStudio() {
                     <div className="transport-options">
                       <div className="speed-control">
                         <div className="speed-control-head">
-                          <span>Track Speed</span>
+                          <span>Track speed</span>
                         </div>
                         <strong className="speed-value">{speedPercent}%</strong>
                         <div className="speed-slider-wrap">

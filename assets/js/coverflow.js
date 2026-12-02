@@ -4,8 +4,11 @@
   const titleEl = document.getElementById("flow-title");
   const subEl = document.getElementById("flow-sub");
   const countEl = document.getElementById("flow-count");
-  const appleEl = document.getElementById("flow-apple");
-  const spotifyEl = document.getElementById("flow-spotify");
+  const prev = document.getElementById("flow-prev");
+  const next = document.getElementById("flow-next");
+  const services = ["apple", "spotify", "youtube", "amazon"].map((key) => ({
+    link: document.getElementById("flow-" + key), key: key + "Url"
+  }));
   if (!stage || !window.DELTAX_CATALOG) return;
 
   const all = window.DELTAX_CATALOG.slice().sort((a, b) =>
@@ -25,6 +28,8 @@
   let lastT = 0;
   let downX = 0;
   let nodes = [];
+  let frame = 0;
+  let shown = null;
 
   const maxIndex = () => items.length - 1;
 
@@ -32,29 +37,46 @@
     return nodes.length ? nodes[0].offsetWidth : 300;
   }
 
+  function animate() {
+    if (!frame) frame = requestAnimationFrame(tick);
+  }
+
+  function moveTo(index) {
+    target = Math.max(0, Math.min(maxIndex(), index));
+    mode = "spring";
+    if (prefersReduced) {
+      current = Math.round(target);
+      vel = 0;
+      layout();
+      meta();
+    } else {
+      animate();
+    }
+  }
+
   function set(list, keepSlug) {
+    shown = null;
     items = list;
     stage.innerHTML = "";
     nodes = items.map((rel) => {
       const el = document.createElement("button");
       el.type = "button";
+      el.tabIndex = -1;
       el.className = "flow-item is-hidden";
       el.setAttribute("aria-label", `${rel.title}, ${rel.year}`);
       const img = document.createElement("img");
       img.className = "cover";
-      img.alt = `${rel.title} cover art by DeltaX`;
+      img.alt = "";
       img.draggable = false;
       img.decoding = "async";
-      img.loading = "eager";
       img.dataset.src = `assets/img/${rel.cover}`;
       el.append(img);
       el.addEventListener("dragstart", (e) => e.preventDefault());
       el.addEventListener("click", (e) => {
-        if (Math.abs(e.clientX - downX) > 8) return;
+        if (e.detail && Math.abs(e.clientX - downX) > 8) return;
         const i = items.indexOf(rel);
         if (Math.abs(i - current) > 0.35) {
-          target = i;
-          mode = "spring";
+          moveTo(i);
         }
       });
       stage.appendChild(el);
@@ -71,18 +93,6 @@
     mode = "spring";
     layout();
     meta();
-    loadRightToLeft();
-  }
-
-  function loadRightToLeft() {
-    for (let i = nodes.length - 1; i >= 0; i--) {
-      const imgs = nodes[i].querySelectorAll("img[data-src]");
-      for (const img of imgs) {
-        if (i >= nodes.length - 16) img.fetchPriority = "high";
-        img.src = img.dataset.src;
-        img.removeAttribute("data-src");
-      }
-    }
   }
 
   function layout() {
@@ -97,6 +107,12 @@
         return;
       }
       el.classList.remove("is-hidden");
+      const img = el.firstElementChild;
+      if (img.dataset.src) {
+        if (abs < 0.5) img.fetchPriority = "high";
+        img.src = img.dataset.src;
+        delete img.dataset.src;
+      }
 
       const sign = d < 0 ? -1 : 1;
       const t = Math.min(abs, 1);
@@ -122,7 +138,8 @@
   function meta() {
     const i = Math.round(Math.max(0, Math.min(maxIndex(), current)));
     const rel = items[i];
-    if (!rel) return;
+    if (!rel || rel === shown) return;
+    shown = rel;
     if (titleEl.textContent !== rel.title) titleEl.textContent = rel.title;
     const kind = rel.kind === "ep" ? "EP" : rel.kind[0].toUpperCase() + rel.kind.slice(1);
     const when = rel.releaseDate
@@ -134,12 +151,18 @@
       : rel.year;
     const sub = `${kind}  ·  ${when}  ·  ${rel.genre}  ·  ${rel.tracks} track${rel.tracks === 1 ? "" : "s"}`;
     if (subEl.textContent !== sub) subEl.textContent = sub;
-    if (appleEl && rel.appleUrl && appleEl.getAttribute("href") !== rel.appleUrl) {
-      appleEl.setAttribute("href", rel.appleUrl);
+    for (const {link, key} of services) {
+      if (!link) continue;
+      const url = rel[key];
+      if (key === "spotifyUrl") {
+        link.textContent = url?.includes("/search/") ? "Search Spotify" : "Spotify";
+      }
+      link.hidden = !url;
+      if (url) link.href = url;
+      else link.removeAttribute("href");
     }
-    if (spotifyEl && rel.spotifyUrl && spotifyEl.getAttribute("href") !== rel.spotifyUrl) {
-      spotifyEl.setAttribute("href", rel.spotifyUrl);
-    }
+    if (prev) prev.disabled = i === 0;
+    if (next) next.disabled = i === maxIndex();
     if (countEl) {
       const c = `${i + 1} / ${items.length}`;
       if (countEl.textContent !== c) countEl.textContent = c;
@@ -147,6 +170,7 @@
   }
 
   function tick() {
+    frame = 0;
     if (mode === "inertia") {
       current += vel;
       vel *= 0.962;
@@ -173,7 +197,8 @@
     }
     layout();
     meta();
-    requestAnimationFrame(tick);
+    if (mode === "inertia" || (mode === "spring" && current !== target)) animate();
+    else if (mode === "spring") vel = 0;
   }
 
   wrap.addEventListener("pointerdown", (e) => {
@@ -184,7 +209,7 @@
     lastT = performance.now();
     vel = 0;
     try {
-      wrap.setPointerCapture(e.pointerId);
+      e.target.setPointerCapture(e.pointerId);
     } catch (_) {}
   });
   wrap.addEventListener("pointermove", (e) => {
@@ -202,16 +227,18 @@
     current = next;
     lastX = e.clientX;
     lastT = now;
+    layout();
+    meta();
   });
   const endDrag = () => {
     if (mode !== "drag") return;
     wrap.classList.remove("is-dragging");
     vel = Math.max(-1.5, Math.min(1.5, vel));
-    if (Math.abs(vel) > 0.06) {
+    if (!prefersReduced && Math.abs(vel) > 0.06) {
       mode = "inertia";
+      animate();
     } else {
-      target = Math.round(Math.max(0, Math.min(maxIndex(), current)));
-      mode = "spring";
+      moveTo(Math.round(current));
     }
   };
   wrap.addEventListener("pointerup", endDrag);
@@ -225,47 +252,43 @@
       let d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
       if (e.deltaMode === 1) d *= 16;
       if (Math.abs(d) < 0.5) return;
-      target = Math.max(0, Math.min(maxIndex(), target + d * 0.0042));
-      mode = "spring";
+      moveTo(target + d * 0.0042);
       clearTimeout(wheelTimer);
       wheelTimer = setTimeout(() => {
-        target = Math.round(target);
+        moveTo(Math.round(target));
       }, 140);
     },
     { passive: false }
   );
 
+  prev?.addEventListener("click", () => moveTo(Math.round(target) - 1));
+  next?.addEventListener("click", () => moveTo(Math.round(target) + 1));
+
   document.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowRight") {
-      target = Math.min(maxIndex(), target + 1);
-      mode = "spring";
-    }
-    if (e.key === "ArrowLeft") {
-      target = Math.max(0, target - 1);
-      mode = "spring";
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      e.preventDefault();
+      moveTo(Math.round(target) + (e.key === "ArrowRight" ? 1 : -1));
     }
   });
 
-  document.querySelectorAll("[data-filter]").forEach((btn) => {
+  const filters = document.querySelectorAll("[data-filter]");
+  filters.forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll("[data-filter]").forEach((b) => b.classList.toggle("is-on", b === btn));
+      filters.forEach((b) => {
+        b.classList.toggle("is-on", b === btn);
+        b.setAttribute("aria-pressed", String(b === btn));
+      });
       const keep = items[Math.round(current)]?.slug;
       const next = btn.dataset.filter === "all" ? all : all.filter((r) => r.kind === btn.dataset.filter);
       set(next, keep);
     });
   });
 
-  const nav = document.querySelector(".nav");
-  const toggle = document.querySelector(".nav-toggle");
-  if (toggle && nav) toggle.addEventListener("click", () => nav.classList.toggle("is-open"));
+  new ResizeObserver(layout).observe(wrap);
 
-  addEventListener("resize", () => layout());
-
+  document.querySelector(".filters").hidden = false;
+  const controls = document.querySelector(".flow-controls");
+  if (controls) controls.hidden = false;
   set(all);
-  if (!prefersReduced) {
-    requestAnimationFrame(tick);
-  } else {
-    layout();
-    meta();
-  }
 })();

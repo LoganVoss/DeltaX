@@ -15,6 +15,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 html, body {
   margin: 0;
@@ -112,12 +113,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   min-height: calc(100svh - var(--nav-h));
   display: grid;
   grid-template-rows: auto auto minmax(0, 1fr) auto;
+  grid-template-areas: "heading" "filters" "covers" "meta";
   justify-items: center;
   padding: 16px 0 28px;
   overflow: hidden;
   position: relative;
 }
 .hero-kicker {
+  grid-area: heading;
   font-size: 11px;
   letter-spacing: 0.28em;
   text-transform: uppercase;
@@ -125,6 +128,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   margin-bottom: 8px;
 }
 .flow-wrap {
+  grid-area: covers;
+  container-type: size;
   width: 100%;
   height: auto;
   min-height: 0;
@@ -147,10 +152,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: absolute;
   top: 50%;
   left: 50%;
-  width: var(--cover);
+  --art-size: min(var(--cover), max(1px, calc(100cqh - 48px)));
+  width: var(--art-size);
   aspect-ratio: 1;
-  margin-left: calc(var(--cover) / -2);
-  margin-top: calc(var(--cover) / -2);
+  margin-left: calc(var(--art-size) / -2);
+  margin-top: calc(var(--art-size) / -2);
   padding: 0;
   border: 0;
   background: none;
@@ -173,6 +179,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .flow-meta {
+  grid-area: meta;
   text-align: center;
   margin-top: 0;
   padding: 8px 24px 0;
@@ -190,9 +197,22 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 14px;
   letter-spacing: 0.04em;
 }
+.flow-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 6px;
+}
+.flow-controls button {
+  padding: 6px 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.flow-controls button:hover:enabled { color: var(--ink); text-decoration: underline; }
+.flow-controls button:disabled { opacity: 0.45; cursor: default; }
 .flow-count {
-  margin: 10px 0 0;
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.22em;
   color: var(--faint);
   font-variant-numeric: tabular-nums;
@@ -206,6 +226,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .filters {
+  grid-area: filters;
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
@@ -734,14 +755,20 @@ footer {
 }
 
 @media (orientation: landscape) and (max-height: 500px) {
-  .hero { --cover: min(46vh, 200px); padding: 4px 0 8px; }
+  .hero {
+    --cover: min(46vh, 200px);
+    padding: 4px 0 8px;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    grid-template-areas: "filters" "covers" "meta";
+  }
+  .flow-item { --art-size: min(var(--cover), max(1px, calc(100cqh - 12px))); }
   .hero-kicker { display: none; }
   .filters { margin: 4px 0 0; }
   .filter { padding: 5px 11px; font-size: 10px; }
   .flow-meta { padding-top: 4px; }
   .flow-title { font-size: 22px; }
   .flow-sub { font-size: 11px; }
-  .flow-count { display: none; }
+  .flow-controls { margin-top: 0; }
   .flow-links { margin-top: 6px; }
   .flow-links .btn { padding: 8px 14px; font-size: 10px; }
 }
