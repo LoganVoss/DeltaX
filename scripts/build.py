@@ -387,11 +387,10 @@ def build_champagne() -> None:
     <div>
       <p class="eyebrow">Champagne</p>
       <h1>Master AI music.</h1>
-      <p class="lede">Champagne is free to use. Select a track, pick a style, and export your master.</p>
+      <p class="lede">Select a track, pick a style, and export your master.</p>
       <div class="links">
-        <a class="btn" href="studio/">Try in your browser</a>
-        <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">iOS App Store</a>
-        <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788?mt=12" target="_blank" rel="noopener">Mac App Store</a>
+        <a class="btn" href="studio/">Try Now</a>
+        <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">App Store</a>
       </div>
     </div>
     <img class="champagne-icon" src="assets/img/champagne-icon.png" alt="Champagne app icon" width="1024" height="1024">
@@ -444,9 +443,8 @@ def build_champagne() -> None:
   <section class="section champagne-close">
     <h2>Master your track</h2>
     <div class="links">
-      <a class="btn" href="studio/">Try in your browser</a>
-      <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">iOS App Store</a>
-      <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788?mt=12" target="_blank" rel="noopener">Mac App Store</a>
+      <a class="btn" href="studio/">Try Now</a>
+      <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">App Store</a>
     </div>
   </section>
 </main>
