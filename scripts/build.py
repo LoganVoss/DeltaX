@@ -387,7 +387,7 @@ def build_champagne() -> None:
     <div>
       <p class="eyebrow">Champagne</p>
       <h1>Master AI music.</h1>
-      <p class="lede">Champagne is free to use. Drop in a track, pick a style, and export your finished master.</p>
+      <p class="lede">Champagne is free to use. Select a track, pick a style, and export your master.</p>
       <div class="links">
         <a class="btn" href="studio/">Try in your browser</a>
         <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">iOS App Store</a>
