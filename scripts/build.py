@@ -370,17 +370,12 @@ def build_champagne() -> None:
         "name": "Champagne",
         "applicationCategory": "MultimediaApplication",
         "description": "A one-click mastering studio for AI music with four mastering styles and unlimited local exports.",
-        "offers": {
-            "@type": "Offer",
-            "price": "49.99",
-            "priceCurrency": "USD",
-        },
         "author": {"@id": f"{SITE}/#deltax"},
     })
     extra = f'<script type="application/ld+json">{software_ld}</script>'
     page = f"""{head(
         "Champagne | AI Music Mastering",
-        "Try Champagne in your browser, or get the Mac app for $49.99. Choose from four mastering styles and export your track as a 24-bit WAV.",
+        "Try Champagne in your browser, or get the Mac app. Choose from four mastering styles and export your track as a 24-bit WAV.",
         "champagne.html",
         "assets/img/champagne-icon.png",
         extra,
@@ -392,11 +387,7 @@ def build_champagne() -> None:
     <div>
       <p class="eyebrow">Champagne</p>
       <h1>Master AI music.</h1>
-      <p class="lede">Drop in a track, pick a style, and export your finished master.</p>
-      <div class="champagne-buy">
-        <span class="price">$49.99</span>
-        <span class="price-note">One price. Unlimited masters.</span>
-      </div>
+      <p class="lede">Champagne is free to use. Drop in a track, pick a style, and export your finished master.</p>
       <div class="links">
         <a class="btn" href="studio/">Try in your browser</a>
         <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788?mt=12" target="_blank" rel="noopener">Mac App Store</a>
@@ -450,11 +441,7 @@ def build_champagne() -> None:
   </section>
 
   <section class="section champagne-close">
-    <h2>Pay once. No subscription.</h2>
-    <div class="champagne-buy">
-      <span class="price">$49.99</span>
-      <span class="price-note">Unlimited masters. Forever.</span>
-    </div>
+    <h2>Master your track</h2>
     <div class="links">
       <a class="btn" href="studio/">Try in your browser</a>
       <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788?mt=12" target="_blank" rel="noopener">Mac App Store</a>
