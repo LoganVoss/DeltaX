@@ -213,7 +213,6 @@ def build_index() -> None:
     <div class="flow-meta">
       <h1 class="flow-title" id="flow-title" aria-live="polite">{esc(latest['title'])}</h1>
       <p class="flow-sub" id="flow-sub">{kind} · {release_date} · {esc(latest['genre'])} · {tracks}</p>
-      <p class="flow-count" id="flow-count">{len(slim)} / {len(slim)}</p>
       <div class="flow-links">
         {''.join(links)}
       </div>
@@ -310,7 +309,6 @@ def build_about() -> None:
     </div>
     <div class="stats">
       <div><span class="stat-n">25+</span><span class="stat-l">Studio albums</span></div>
-      <div><span class="stat-n">{len(CATALOG)}</span><span class="stat-l">Releases</span></div>
       <div><span class="stat-n">100K+</span><span class="stat-l">Pixabay downloads</span></div>
       <div><span class="stat-n">1M+</span><span class="stat-l">Streams</span></div>
     </div>

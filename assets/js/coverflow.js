@@ -3,7 +3,6 @@
   const wrap = document.getElementById("flow-wrap");
   const titleEl = document.getElementById("flow-title");
   const subEl = document.getElementById("flow-sub");
-  const countEl = document.getElementById("flow-count");
   const services = ["apple", "spotify", "youtube", "amazon"].map((key) => ({
     link: document.getElementById("flow-" + key), key: key + "Url"
   }));
@@ -158,10 +157,6 @@
       link.hidden = !url;
       if (url) link.href = url;
       else link.removeAttribute("href");
-    }
-    if (countEl) {
-      const c = `${i + 1} / ${items.length}`;
-      if (countEl.textContent !== c) countEl.textContent = c;
     }
   }
 

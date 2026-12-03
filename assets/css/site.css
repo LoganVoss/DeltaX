@@ -197,13 +197,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 14px;
   letter-spacing: 0.04em;
 }
-.flow-count {
-  margin: 8px 0 0;
-  font-size: 12px;
-  letter-spacing: 0.22em;
-  color: var(--faint);
-  font-variant-numeric: tabular-nums;
-}
 .flow-links {
   display: flex;
   flex-wrap: wrap;
@@ -289,7 +282,7 @@ h2 { font-size: clamp(32px, 5vw, 56px); }
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   margin: 56px 0 0;
   padding-top: 40px;
@@ -719,7 +712,7 @@ footer {
   .nav.is-open .nav-links { display: flex; }
   .nav-toggle { display: block; }
   .section, .release, .about-hero { padding-left: 20px; padding-right: 20px; }
-  .stats { grid-template-columns: 1fr 1fr; }
+  .stats { column-gap: 12px; }
   .release, .tl-item, .photo-gallery, .story-split, .story-split-reverse, .champagne-hero, .champagne-detail { grid-template-columns: 1fr; }
   .photo-gallery { gap: 36px; }
   .photo-gallery .photo-wide { grid-column: auto; }
@@ -755,7 +748,6 @@ footer {
   .flow-meta { padding-top: 4px; }
   .flow-title { font-size: 22px; }
   .flow-sub { font-size: 11px; }
-  .flow-count { margin-top: 0; }
   .flow-links { margin-top: 6px; }
   .flow-links .btn { padding: 8px 14px; font-size: 10px; }
 }
