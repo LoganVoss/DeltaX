@@ -375,7 +375,7 @@ def build_champagne() -> None:
     extra = f'<script type="application/ld+json">{software_ld}</script>'
     page = f"""{head(
         "Champagne | AI Music Mastering",
-        "Try Champagne in your browser, or get the Mac app. Choose from four mastering styles and export your track as a 24-bit WAV.",
+        "Try Champagne in your browser, or get the app for iOS or Mac. Choose from four mastering styles and export your track as a 24-bit WAV.",
         "champagne.html",
         "assets/img/champagne-icon.png",
         extra,
@@ -390,6 +390,7 @@ def build_champagne() -> None:
       <p class="lede">Champagne is free to use. Drop in a track, pick a style, and export your finished master.</p>
       <div class="links">
         <a class="btn" href="studio/">Try in your browser</a>
+        <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">iOS App Store</a>
         <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788?mt=12" target="_blank" rel="noopener">Mac App Store</a>
       </div>
     </div>
@@ -444,6 +445,7 @@ def build_champagne() -> None:
     <h2>Master your track</h2>
     <div class="links">
       <a class="btn" href="studio/">Try in your browser</a>
+      <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">iOS App Store</a>
       <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788?mt=12" target="_blank" rel="noopener">Mac App Store</a>
     </div>
   </section>
