@@ -2043,10 +2043,6 @@ export function ChampagneStudio() {
             >
               <span className="brand-mark champagne-brand-icon welcome-mark" aria-hidden="true" />
               <h1 className="champagne-display">Champagne Studio</h1>
-              <p className="empty-copy">
-                Pick a mastering style, compare the result with your original
-                track, and download a 24-bit WAV. Everything runs in your browser.
-              </p>
               <div className="empty-actions">
                 <Button
                   className="gold-primary"
