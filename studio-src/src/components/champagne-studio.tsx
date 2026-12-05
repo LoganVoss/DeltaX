@@ -1962,9 +1962,6 @@ export function ChampagneStudio() {
         if (file) void loadFile(file);
       }}
     >
-      <div className="ambient ambient-violet" />
-      <div className="ambient ambient-gold" />
-
       <div key={studioView} className={`studio-view studio-view-${studioView}`}>
         {!isLoadingView && (
           <header className="studio-header">
@@ -1973,14 +1970,12 @@ export function ChampagneStudio() {
               href="../champagne.html"
               aria-label="Back to Champagne"
             >
-              <span className="brand-mark" aria-hidden="true" />
+              <span className="brand-mark champagne-brand-icon" aria-hidden="true" />
               <span>
-                <span className="brand-wordmark">CHAMPAGNE</span>
+                <span className="brand-wordmark">Champagne</span>
                 <span className="brand-subtitle">MASTERING STUDIO</span>
               </span>
             </a>
-
-            <span className="header-center-slot" aria-hidden="true" />
 
             <div className="header-actions">
               {track && (
@@ -1989,8 +1984,9 @@ export function ChampagneStudio() {
                   variant="outline"
                   size="lg"
                   onClick={returnHome}
+                  aria-label="New track"
                 >
-                  <Plus /> New track
+                  <Plus /> <span>New track</span>
                 </Button>
               )}
               {track && (
@@ -2045,7 +2041,8 @@ export function ChampagneStudio() {
             <div
               className={`empty-drop surface ${isDropTargeted ? 'is-targeted' : ''}`}
             >
-              <h1>Your sound just leveled up.</h1>
+              <span className="brand-mark champagne-brand-icon welcome-mark" aria-hidden="true" />
+              <h1 className="champagne-display">Champagne Studio</h1>
               <p className="empty-copy">
                 Pick a mastering style, compare the result with your original
                 track, and download a 24-bit WAV. Everything runs in your browser.
@@ -2056,7 +2053,7 @@ export function ChampagneStudio() {
                   size="lg"
                   onClick={() => fileInputRef.current?.click()}
                 >
-                  <Music2 /> Select audio
+                  <Music2 /> Select Audio
                 </Button>
                 <Button
                   className="demo-button"

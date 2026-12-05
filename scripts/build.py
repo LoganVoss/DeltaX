@@ -69,9 +69,13 @@ def head(
     image: str,
     extra: str = "",
     prefix: str = "",
+    *,
+    theme_color: str = "#ffffff",
+    icon: str = "assets/favicon.svg",
 ) -> str:
     canon = f"{SITE}/{path}" if path else SITE + "/"
     img = image if image.startswith("http") else f"{SITE}/{image.lstrip('/')}"
+    icon_type = ' type="image/svg+xml"' if icon.endswith(".svg") else ''
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -82,7 +86,7 @@ def head(
 <link rel="canonical" href="{esc(canon)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Logan Mackenzie Voss">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="{theme_color}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeltaX">
 <meta property="og:title" content="{esc(title)}">
@@ -94,8 +98,8 @@ def head(
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(img)}">
 <meta name="twitter:creator" content="@LoganxVoss">
-<link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{prefix}assets/favicon.svg">
+<link rel="icon" href="{prefix}{icon}"{icon_type}>
+<link rel="apple-touch-icon" href="{prefix}{icon}">
 <link rel="stylesheet" href="{prefix}{asset('assets/css/site.css')}">
 {extra}
 </head>"""
@@ -372,33 +376,38 @@ def build_champagne() -> None:
         "description": "A one-click mastering studio for AI music with four mastering styles and unlimited local exports.",
         "author": {"@id": f"{SITE}/#deltax"},
     })
-    extra = f'<script type="application/ld+json">{software_ld}</script>'
+    icon = asset("assets/img/champagne-icon.png")
+    extra = f'''<link rel="stylesheet" href="{asset("assets/css/champagne-theme.css")}">
+<link rel="stylesheet" href="{asset("assets/css/champagne.css")}">
+<script type="application/ld+json">{software_ld}</script>'''
     page = f"""{head(
         "Champagne | AI Music Mastering",
         "Try Champagne in your browser, or get the app for iOS or Mac. Choose from four mastering styles and export your track as a 24-bit WAV.",
         "champagne.html",
-        "assets/img/champagne-icon.png",
+        icon,
         extra,
+        theme_color="#0e0a07",
+        icon=icon,
     )}
-<body>
+<body class="champagne-page">
 {nav("champagne")}
 <main>
   <section class="section champagne-hero">
     <div>
       <p class="eyebrow">Champagne</p>
-      <h1>Master AI music.</h1>
+      <h1 class="champagne-display">Master AI music.</h1>
       <p class="lede">Select a track, pick a style, and export your master.</p>
       <div class="links">
-        <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">App Store</a>
+        <a class="btn champagne-primary" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">App Store</a>
         <a class="btn" href="studio/">Try Now</a>
       </div>
     </div>
-    <img class="champagne-icon" src="assets/img/champagne-icon.png" alt="Champagne app icon" width="1024" height="1024">
+    <img class="champagne-icon champagne-brand-icon" src="{icon}" alt="Champagne app icon" width="1024" height="1024">
   </section>
 
   <section class="section champagne-origin">
     <p class="eyebrow">Created through experience</p>
-    <h2>Filling the gap</h2>
+    <h2 class="champagne-display">Filling the gap</h2>
     <div class="prose">
       <p>I started exploring AI music tools because I wanted to understand how they worked. I made most of my catalog without AI, and I'm very proud of that. As an artist, I want to know what's available to me from every angle.</p>
       <p>The tools can write a song. They do not make it sound finished. That's where Champagne comes in.</p>
@@ -407,7 +416,7 @@ def build_champagne() -> None:
 
   <section class="section champagne-process">
     <p class="eyebrow">Easy peasy</p>
-    <h2>Four steps</h2>
+    <h2 class="champagne-display">Four steps</h2>
     <div class="steps">
       <div class="step"><span>01</span><b>Import</b><p>WAV, AIFF, MP3, M4A, or FLAC</p></div>
       <div class="step"><span>02</span><b>Pick a style</b><p>Choose one of four mastering styles for your track.</p></div>
@@ -420,7 +429,7 @@ def build_champagne() -> None:
     <div class="champagne-detail">
       <div>
         <p class="eyebrow">Teardown</p>
-        <h2>Under the hood</h2>
+        <h2 class="champagne-display">Under the hood</h2>
       </div>
       <div class="prose">
         <p>Champagne analyzes your track, adjusts its level and EQ, applies compression, and controls peaks. Processing runs on your device.</p>
@@ -431,7 +440,7 @@ def build_champagne() -> None:
 
   <section class="section champagne-styles">
     <p class="eyebrow">Mastering</p>
-    <h2>Four styles</h2>
+    <h2 class="champagne-display">Four styles</h2>
     <div class="styles">
       <div class="style"><b>Full Power</b><span>Loud and punchy.</span></div>
       <div class="style"><b>Warm Presence</b><span>Warm and close.</span></div>
@@ -441,9 +450,9 @@ def build_champagne() -> None:
   </section>
 
   <section class="section champagne-close">
-    <h2>Master your track</h2>
+    <h2 class="champagne-display">Master your track</h2>
     <div class="links">
-      <a class="btn" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">App Store</a>
+      <a class="btn champagne-primary" href="https://apps.apple.com/us/app/champagne-mastering-studio/id6758863788" target="_blank" rel="noopener">App Store</a>
       <a class="btn" href="studio/">Try Now</a>
     </div>
   </section>

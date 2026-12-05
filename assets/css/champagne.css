@@ -1,0 +1,187 @@
+.champagne-page {
+  color-scheme: dark;
+  --bg: var(--champagne-deep);
+  --ink: var(--champagne-text);
+  --muted: var(--champagne-muted);
+  --faint: var(--champagne-muted);
+  --line: var(--champagne-border);
+  --line-strong: var(--champagne-border-strong);
+  background: var(--champagne-backdrop);
+}
+
+.champagne-page .nav {
+  background: rgb(14 10 7 / 80%);
+}
+
+.champagne-page .nav-links a:hover,
+.champagne-page .nav-links a.is-active {
+  color: var(--champagne-highlight);
+}
+
+.champagne-page .section {
+  padding-block: clamp(48px, 8vw, 96px);
+}
+
+.champagne-page .prose {
+  color: var(--champagne-muted);
+}
+
+.champagne-page .eyebrow {
+  color: var(--champagne-highlight);
+}
+
+.champagne-page .champagne-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.72fr);
+  min-height: min(610px, calc(100svh - var(--nav-h)));
+  align-items: center;
+  gap: clamp(28px, 7vw, 92px);
+}
+
+.champagne-page .champagne-hero h1 {
+  max-width: 11ch;
+  font-size: clamp(54px, 8.9vw, 120px);
+  line-height: 0.94;
+}
+
+.champagne-page .champagne-hero .lede {
+  margin-top: 24px;
+}
+
+.champagne-page .champagne-icon {
+  width: min(100%, 308px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 23%;
+}
+
+.champagne-page .links {
+  gap: 12px;
+}
+
+.champagne-page .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 24px;
+  border: 1px solid var(--champagne-border-strong);
+  background: var(--champagne-glass);
+  color: var(--champagne-text);
+  box-shadow: var(--champagne-glass-shadow);
+  backdrop-filter: blur(12px) saturate(130%);
+  transition:
+    border-color 180ms var(--champagne-ease),
+    box-shadow 180ms var(--champagne-ease),
+    transform 180ms var(--champagne-ease);
+}
+
+.champagne-page .btn.champagne-primary {
+  background: var(--champagne-gold-fill);
+  color: var(--champagne-action-ink);
+  box-shadow: inset 0 1px 0 rgb(255 250 232 / 65%), 0 8px 26px rgb(192 124 43 / 23%);
+}
+
+.champagne-page .btn:hover {
+  border-color: var(--champagne-highlight);
+  transform: translateY(-2px);
+}
+
+.champagne-page .btn:active {
+  transform: scale(0.98);
+}
+
+.champagne-page a:focus-visible,
+.champagne-page button:focus-visible {
+  outline: 2px solid var(--champagne-highlight);
+  outline-offset: 4px;
+}
+
+.champagne-page .champagne-origin,
+.champagne-page .champagne-styles,
+.champagne-page .champagne-close {
+  border-block-start: 1px solid var(--champagne-border);
+  background: var(--champagne-glass);
+}
+
+.champagne-page .step,
+.champagne-page .style {
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid var(--champagne-border);
+  border-radius: 20px;
+  background: var(--champagne-glass);
+  box-shadow: var(--champagne-glass-shadow);
+}
+
+.champagne-page .styles {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.champagne-page .style span {
+  color: var(--champagne-muted);
+}
+
+.champagne-page .steps,
+.champagne-page .styles {
+  gap: 12px;
+}
+
+.champagne-page .step span {
+  color: var(--champagne-highlight);
+}
+
+@media (max-width: 860px) {
+  .champagne-page .nav-links {
+    background: var(--champagne-inset);
+  }
+
+  .champagne-page .champagne-hero {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.5fr);
+  }
+
+  .champagne-page .steps,
+  .champagne-page .styles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .champagne-page .champagne-hero {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .champagne-page .champagne-hero h1,
+  .champagne-page .champagne-hero .lede {
+    margin-inline: auto;
+  }
+
+  .champagne-page .champagne-hero .links {
+    justify-content: center;
+  }
+
+  .champagne-page .champagne-icon {
+    grid-row: 1;
+    width: clamp(126px, 36vw, 176px);
+    justify-self: center;
+  }
+
+  .champagne-page .step,
+  .champagne-page .style {
+    padding: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .champagne-page .btn {
+    transition: none;
+  }
+
+  .champagne-page .btn:hover,
+  .champagne-page .btn:active {
+    transform: none;
+  }
+}

@@ -110,11 +110,11 @@ export function WaveformEditor({
         const inSelection = x >= startX && x <= endX;
         context.fillStyle = mastered
           ? inSelection
-            ? 'rgba(220,185,97,0.88)'
-            : 'rgba(126,103,53,0.32)'
+            ? 'rgba(246,178,77,0.88)'
+            : 'rgba(192,124,43,0.32)'
           : inSelection
-            ? 'rgba(142,144,153,0.78)'
-            : 'rgba(84,85,92,0.26)';
+            ? 'rgba(193,191,188,0.78)'
+            : 'rgba(103,98,91,0.26)';
         context.beginPath();
         context.roundRect(
           x,
@@ -130,12 +130,12 @@ export function WaveformEditor({
       context.fillRect(0, 0, Math.max(0, startX), height);
       context.fillRect(endX, 0, Math.max(0, width - endX), height);
       context.fillStyle = mastered
-        ? 'rgba(217,179,89,0.026)'
-        : 'rgba(122,125,133,0.025)';
+        ? 'rgba(246,178,77,0.026)'
+        : 'rgba(193,191,188,0.025)';
       context.fillRect(startX, 0, Math.max(0, endX - startX), height);
       context.strokeStyle = mastered
-        ? 'rgba(217,179,89,0.6)'
-        : 'rgba(142,144,153,0.55)';
+        ? 'rgba(246,178,77,0.6)'
+        : 'rgba(193,191,188,0.55)';
       context.beginPath();
       context.roundRect(
         startX + 0.5,
@@ -186,13 +186,13 @@ export function WaveformEditor({
         curve?: number,
       ) => {
         context.fillStyle = primary
-          ? '#d9b359'
+          ? '#f6b24d'
           : active
             ? '#f0f0f3'
             : 'rgba(195,197,204,0.72)';
         context.fillRect(x - 1, 0, primary ? 2 : 1.25, height);
         context.fillStyle = primary
-          ? '#d9b359'
+          ? '#f6b24d'
           : active
             ? '#ececf0'
             : '#686971';
@@ -260,9 +260,9 @@ export function WaveformEditor({
       if (playheadIsInsideKeepRegion) {
         const playheadX =
           duration > 0 ? clamp((currentTime / duration) * width, 0, width) : 0;
-        context.strokeStyle = '#f5dc94';
+        context.strokeStyle = '#ffe2aa';
         context.lineWidth = 1.25;
-        context.shadowColor = 'rgba(245,220,148,0.6)';
+        context.shadowColor = 'rgba(255,226,170,0.6)';
         context.shadowBlur = 8;
         context.beginPath();
         context.moveTo(playheadX, 0);
