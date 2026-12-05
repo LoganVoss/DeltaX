@@ -30,7 +30,6 @@
   object-fit: contain;
   border: 1px solid var(--champagne-border-strong);
   border-radius: 23%;
-  box-shadow: 0 12px 36px rgb(192 124 43 / 22%);
 }
 
 .champagne-display {
